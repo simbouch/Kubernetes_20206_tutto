@@ -22,7 +22,7 @@ spec:
       containers:
       - name: kubernetes-demo-container
         # IMPORTANT: Replace 'yourdockerhubusername' with your actual DockerHub username
-        image: bouchaiib2024/kubernetes-demo-app:latest
+        image: bouchaib2024/kubernetes-demo-app:latest
         
         # Image pull policy
         imagePullPolicy: Always
